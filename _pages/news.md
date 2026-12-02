@@ -7,6 +7,8 @@ author_profile: true
 This page lists activities of group members.
 
 ---
+* **Nov 18, 2026** We host a workshop "Climate Adaptation and Power System Resilience" for our EPA research project [CRIE](https://sites.google.com/tcd.ie/crie/home).
+
 * **Sep 3, 2026** Congratulations to Dr. Jin Zhao on being appointed as the vice-chair of [IEEE PES SBLC Loads Subcommittee](https://cmte.ieee.org/pes-sblc-lsc/).
 
 * **August 3, 2026** Congratulations to Ms. Xi Wang on receiving IEEE PES Travel Funding to attend [IEEE PES ISGT EUROPE 2026](https://ieee-isgt-europe.org/) in Budapest, Hungary, where she will present her accepted paper.
