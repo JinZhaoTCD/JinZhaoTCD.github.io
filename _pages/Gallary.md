@@ -8,6 +8,10 @@ Activities in IResX lab.
 
 ---
 # Academic activities
+![Jin](https://JinZhaoTCD.github.io/images/crieNOV18.jpeg)
+* **08/11/2026**
+Our lab hosts a workshop on “Climate Adaptation and Power System Resilience”. Welcome our collaborators from EirGrid and the Potsdam Institute for Climate Impact Research (PIK).
+
 ![Jin](https://JinZhaoTCD.github.io/images/Jin_ISGT.jpeg)
 * **21/10/2026**
 Dr. Jin Zhao attended the plenary discussion 'Navigating in uncertainty: probabilistic models and machine learning in the operation and planning of the power system and its assets to achieve robustness and sustainability' of ISGT Europe conference 2026.
@@ -76,7 +80,10 @@ We visited the ESB substation. Sincerely thank the friendly and highly knowledge
 ---
 
 # Chill activities
-
+![2026autumn](https://JinZhaoTCD.github.io/images/Yanyan_farewell.jpg)
+* **7/2026**
+2026 autumn group get together & farewell to Yanyan He. All the best to Yanyan, We will miss your singing.
+  
 ![2026summer](https://JinZhaoTCD.github.io/images/Farewel_Yuerong.jpg)
 * **7/2026**
 2026 summer group get together & farewell to Yuerong Zhu. All the best to Yuerong, We will miss you :)
