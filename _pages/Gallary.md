@@ -80,8 +80,8 @@ We visited the ESB substation. Sincerely thank the friendly and highly knowledge
 ---
 
 # Chill activities
-![2026autumn](https://JinZhaoTCD.github.io/images/Yanyan_farewell.jpg)
-* **7/2026**
+![2026autumn](https://JinZhaoTCD.github.io/images/Yanyan_farewell.JPG)
+* **9/2026**
 2026 autumn group get together & farewell to Yanyan He. All the best to Yanyan, We will miss your singing.
   
 ![2026summer](https://JinZhaoTCD.github.io/images/Farewel_Yuerong.jpg)
